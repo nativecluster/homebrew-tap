@@ -5,8 +5,8 @@
 #
 #   brew install --cask nativecluster/tap/nativecluster
 cask "nativecluster" do
-  version "0.4.24"
-  sha256 "cf9b9f2c8174abaae92425260b842e3240b6debcf872516d3cb97adbceacc850"
+  version "0.4.25"
+  sha256 "a8c5512132723f81ce1d70ecf06b1c84c43a953e04d71e76673122277383509a"
 
   url "https://updates.nativecluster.com/#{version}/NativeCluster-#{version}.dmg"
   name "NativeCluster"
